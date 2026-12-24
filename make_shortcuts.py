@@ -1,4 +1,4 @@
-"""Creates Start menu shortcuts (with icons) for the four The_5_Seas apps.
+"""Creates Start menu shortcuts (with icons) for the five The_5_Seas apps.
 
 Windows lets only you pin things to the taskbar, so this makes the shortcuts
 and opens their folder: right-click each one > Pin to taskbar.
@@ -30,6 +30,8 @@ APPS = [
      ROOT / "claude-usage-widget", HERE / "usage.ico", 1, "The5Seas.ClaudeUsage"),
     ("Quick Launcher", CMD, '/c "run.bat"', ROOT / "launcher", HERE / "launcher.ico", MINIMIZED,
      "The5Seas.QuickLauncher"),
+    ("Video Transcriber", CMD, '/c "app.bat"', ROOT / "video-transcriber", ROOT / "video-transcriber" / "app" / "app.ico",
+     MINIMIZED, "The5Seas.VideoTranscriber"),
 ]
 
 # Writes System.AppUserModel.ID onto a shortcut, so the running app stacks under its pinned icon.
